@@ -7,6 +7,8 @@ https://blog.csdn.net/weixin_33788244/article/details/86944834
 
 https://www.jianshu.com/p/10237bf13789  【此博文最新】
 
+因为flutter会不定期更新，最好以其官方文档为主：https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps#ios
+
 基本就这几个步骤：
 1. 需要在现有ios工程目录（假设为ios_demo）的同级新建一个flutter_module目录(也即创建一个flutter的module项目)
 2. 在ios_demo工程里新建三个xcodeconfig文件，Debug.xcodeconfig  Release.xcodeconfig  Flutter.xcodeconfig并按教程填好内容
