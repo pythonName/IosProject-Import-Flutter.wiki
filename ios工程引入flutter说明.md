@@ -5,6 +5,8 @@ https://www.jianshu.com/p/5f4aaa72d509?utm_campaign=maleskine&utm_content=note&u
 
 https://blog.csdn.net/weixin_33788244/article/details/86944834
 
+https://www.ctolib.com/jiisd-YHFlutterAdapter.html 【号称三行代码接入flutter】
+
 https://www.jianshu.com/p/10237bf13789  【此博文最新】
 
 因为flutter会不定期更新，最好以其官方文档为主：https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps#ios
