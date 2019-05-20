@@ -14,3 +14,11 @@ https://www.jianshu.com/p/10237bf13789  【此博文最新】
 4. 设置 Flutter 的脚本
    ![](https://upload-images.jianshu.io/upload_images/790890-b7926ea2a3e13ad4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1000)
 5. 修改Flutter脚本 [我主要遇到的坑就是这个Flutter脚本]
+   默认自己的Xcode Run Script编译好的framework并不在项目中，而在你创建flutter module文件夹下。
+代码中有判断，进行生成的目录，需要注释代码让其生成在当前项目目录。
+终端执行命令
+
+open $FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh
+
+注释代码
+![](https://upload-images.jianshu.io/upload_images/790890-802829018ee61de6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/437)
